@@ -6,7 +6,7 @@ Kurz je určen pro vývojáře webových aplikací v jazyce JavaScript
 ### Požadované vstupní znalosti
 Kurz předpokládá předchozí znalost jazyka JavaScript na úrovni kurzu INTJS2
 ### Osnova
-1. Úvod
+1. [Úvod](Úvod)
   - Co je to MVC (a MV-cokoliv)
   - Stručná historie Angular JS
   - Základní koncept
